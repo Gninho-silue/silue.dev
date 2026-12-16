@@ -25,6 +25,18 @@ export const experiences: Experience[] = [
     stack: ['Odoo 17', 'Python', 'Flutter', 'PostgreSQL'],
   },
   {
+    id: 'odoo-badi',
+    company: 'Projet client — Pr. Imad Badi',
+    roleKey: 'experience.odooBadi.role',
+    descriptionKey: 'experience.odooBadi.description',
+    startDate: '2025-11',
+    endDate: '2025-12',
+    current: false,
+    location: 'Maroc',
+    remote: true,
+    stack: ['Odoo 17', 'Odoo 16', 'Python', 'PostgreSQL'],
+  },
+  {
     id: 'techpal',
     company: 'TechPal',
     roleKey: 'experience.techpal.role',

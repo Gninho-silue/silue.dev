@@ -153,6 +153,10 @@
     "present": "Présent",
     "current": "En cours",
     "remote": "Remote",
+    "odooBadi": {
+      "role": "Développeur Odoo (projet client)",
+      "description": "Deux modules Odoo pour un projet client mené par Pr. Imad Badi (ENSA Al Hoceima) : un module de KPI QHSE et un module de numérisation de documents PDF, plus un script Python qui consolide les données de plusieurs fichiers Excel. Développés sur Odoo 17, puis adaptés à l'Odoo 16 du client et installés sur un environnement de test avec ses données réelles."
+    },
     "techpal": {
       "role": "Stagiaire Développeur Full-Stack (PFA)",
       "description": "ERP de gestion des stages sur Odoo 17 : workflow en 6 états, 4 rôles avec droits par enregistrement, 5 types de rapports PDF générés automatiquement, tableau de bord de suivi. Requêtes PostgreSQL optimisées sur 11 modèles (temps de chargement −30 %)."
