@@ -153,6 +153,10 @@
     "present": "Present",
     "current": "Current",
     "remote": "Remote",
+    "odooBadi": {
+      "role": "Odoo Developer (client project)",
+      "description": "Two Odoo modules for a client project led by Pr. Imad Badi (ENSA Al Hoceima): a QHSE KPI module and a PDF document-digitization module, plus a Python script that merges tag data from several Excel files. Built on Odoo 17, then adapted to the client's Odoo 16 and installed on a test environment with real data."
+    },
     "techpal": {
       "role": "Full-Stack Developer Intern (PFA)",
       "description": "Internship-management ERP on Odoo 17: 6-state workflow, 4 roles with record-level permissions, 5 auto-generated PDF report types, tracking dashboard. Optimized PostgreSQL queries across 11 models (−30% load time)."
