@@ -110,6 +110,10 @@
       "title": "DevScope",
       "description": "Entrez un pseudo GitHub, obtenez un rapport : niveau estimé, stack, points forts, rôles adaptés. Next.js 16, gpt-oss-120b via Groq, tests Vitest, CI GitHub Actions et déploiement sur Vercel."
     },
+    "orchestrate": {
+      "title": "Orchestrate — agent de budget publicitaire",
+      "description": "Hackathon HackerRank de 24 h, classé 1 045ᵉ sur 4 448 (top 24 %). Pour 500 demandes marketing, un moteur déterministe (Python, SQLite) calcule chaque métrique et chaque allocation de budget, et un LLM tranche les données ambiguës en texte libre et rédige les explications. Des garde-fous dans le code vérifient chaque sortie du modèle, et un run complet coûte 1,31 $."
+    },
     "agentFlow": {
       "title": "AgentFlow",
       "description": "Cinq agents LangGraph analysent un fichier de données et rédigent un rapport. Le Python qu'ils génèrent tourne dans un sous-processus isolé et corrige ses propres erreurs, en 3 tentatives au plus. Un vérificateur déterministe confronte le rapport aux chiffres réellement calculés, et chaque visiteur ne voit que ses propres tâches. Ollama en local, Groq pour la démo en ligne.",

@@ -110,6 +110,10 @@
       "title": "DevScope",
       "description": "Enter a GitHub username, get a report: estimated level, stack, strengths, matching roles. Next.js 16, gpt-oss-120b via Groq, Vitest tests, GitHub Actions CI and Vercel deployment."
     },
+    "orchestrate": {
+      "title": "Orchestrate — ad budget agent",
+      "description": "24-hour HackerRank challenge, ranked 1,045 of 4,448 (top 24%). For 500 marketing requests, a deterministic engine (Python, SQLite) computes every metric and budget allocation, and an LLM settles ambiguous free-text records and writes the explanations. Code-level guards check every model output, and a full run costs $1.31."
+    },
     "agentFlow": {
       "title": "AgentFlow",
       "description": "Five LangGraph agents analyze a data file and write a report. The Python they generate runs in an isolated subprocess and fixes its own errors, up to 3 attempts. A deterministic checker compares the report with the figures actually computed, and each visitor sees only their own tasks. Ollama locally, Groq for the live demo.",
