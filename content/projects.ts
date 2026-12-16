@@ -60,6 +60,18 @@ export const projects: Project[] = [
     category: 'ai',
   },
   {
+    id: 'orchestrate',
+    titleKey: 'projects.orchestrate.title',
+    descriptionKey: 'projects.orchestrate.description',
+    stack: ['Python', 'SQLite', 'gpt-oss-120b (Cerebras)', 'pytest'],
+    github: 'https://github.com/Gninho-silue/orchestrate-dec26',
+    featured: false,
+    image: '/projects/orchestrate-result.png',
+    imageFit: 'contain',
+    category: 'ai',
+    year: 2026,
+  },
+  {
     id: 'devscope',
     titleKey: 'projects.devscope.title',
     descriptionKey: 'projects.devscope.description',
